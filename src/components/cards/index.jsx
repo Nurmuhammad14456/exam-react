@@ -17,6 +17,7 @@ function add(item) {
       console.log('Item already exists:', item);
    }
 }
+// dsdnvfbxdfcgvbhjmkl,ljhgftdrsedtfghjkjhugyftdrtfgyhjkjhugtfrdtfghuj
 
 const SavatCard = (item) => {
    const existingCart = JSON.parse(localStorage.getItem("cart")) || [];
